@@ -19,7 +19,7 @@
 
 **🐱 我的 GitHub 数据** 
 
-> 🏆 790 今年的贡献 2026
+> 🏆 791 今年的贡献 2026
  > 
 > 📦 13.0 MB 占用了 GitHub 内存 
  > 
@@ -58,26 +58,26 @@
 ⌚︎ 时区: Asia/Shanghai
 
 💬 编程语言: 
-unity                    3 hrs               ███████████████████░░░░░░   77.03% 
-C#                       29 mins             ███░░░░░░░░░░░░░░░░░░░░░░   12.44% 
-Other                    15 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   6.73% 
-ShaderLab                7 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   3.24% 
-GitIgnore file           1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   0.55%
+unity                    3 hrs 15 mins       ███████████████████░░░░░░   78.41% 
+C#                       29 mins             ███░░░░░░░░░░░░░░░░░░░░░░   11.7% 
+Other                    15 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   6.33% 
+ShaderLab                7 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   3.05% 
+GitIgnore file           1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   0.52%
 
 🔥 编辑器: 
-Unity                    2 hrs 4 mins        █████████████░░░░░░░░░░░░   53.13% 
-Rider                    1 hr 50 mins        ███████████░░░░░░░░░░░░░░   46.87%
+Unity                    2 hrs 19 mins       ██████████████░░░░░░░░░░░   55.94% 
+Rider                    1 hr 50 mins        ███████████░░░░░░░░░░░░░░   44.06%
 
 🐱‍💻 项目: 
-Unity-Grass-Rendering-Six1 hr 18 mins        ████████░░░░░░░░░░░░░░░░░   33.42% 
-URP-Gaussian-Blur-Rendere1 hr 3 mins         ██████░░░░░░░░░░░░░░░░░░░   27.17% 
-ShaderGraph-Energy-Shield51 mins             █████░░░░░░░░░░░░░░░░░░░░   21.88% 
-FullscreenSG-Outline-URP 23 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   9.98% 
-Voronoi-Lava-ShaderGraph 13 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   5.58%
+URP-Gaussian-Blur-Rendere1 hr 3 mins         ██████░░░░░░░░░░░░░░░░░░░   25.54% 
+ShaderGraph-Energy-Shield51 mins             █████░░░░░░░░░░░░░░░░░░░░   20.58% 
+Unity-Grass-Rendering-Six50 mins             █████░░░░░░░░░░░░░░░░░░░░   20.31% 
+MGS-StealthCamo-ShaderGra34 mins             ███░░░░░░░░░░░░░░░░░░░░░░   13.67% 
+FullscreenSG-Outline-URP 23 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   9.39%
 
 💻 操作系统: 
-Unknown OS               2 hrs 4 mins        █████████████░░░░░░░░░░░░   53.13% 
-Windows                  1 hr 50 mins        ███████████░░░░░░░░░░░░░░   46.87%
+Unknown OS               2 hrs 19 mins       ██████████████░░░░░░░░░░░   55.94% 
+Windows                  1 hr 50 mins        ███████████░░░░░░░░░░░░░░   44.06%
 
 ```
 
@@ -91,7 +91,7 @@ ShaderLab                2 repos             ░░░░░░░░░░░�
 
 
 
- Last Updated on 28/11/2026
+ Last Updated on 29/11/2026
 <!--END_SECTION:waka-->
 
 ### 📈 编码语言统计
