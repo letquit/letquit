@@ -15,37 +15,37 @@
 
 <strong>WakaTime</strong>
 <!--START_SECTION:waka-->
-![Lines of code](https://img.shields.io/badge/%E4%BB%8E%E3%80%8C%E4%BD%A0%E5%A5%BD%E4%B8%96%E7%95%8C%E3%80%8D%E6%88%91%E5%B7%B2%E7%BB%8F%E5%86%99%E4%BA%86-29.7%20million%20%E8%A1%8C%E4%BB%A3%E7%A0%81-blue)
+![Lines of code](https://img.shields.io/badge/%E4%BB%8E%E3%80%8C%E4%BD%A0%E5%A5%BD%E4%B8%96%E7%95%8C%E3%80%8D%E6%88%91%E5%B7%B2%E7%BB%8F%E5%86%99%E4%BA%86-30.2%20million%20%E8%A1%8C%E4%BB%A3%E7%A0%81-blue)
 
 **🐱 我的 GitHub 数据** 
 
-> 🏆 791 今年的贡献 2026
+> 🏆 794 今年的贡献 2026
  > 
 > 📦 13.0 MB 占用了 GitHub 内存 
  > 
 > 🚫 不开放招聘
  > 
-> 📜 270 公共仓库 
+> 📜 273 公共仓库 
  > 
 > 🔑 1 私人仓库 
  > 
 **我是早起的 🐤** 
 
 ```text
-🌞 早晨         28 commits     █████░░░░░░░░░░░░░░░░░░░░   23.33% 
+🌞 早晨         29 commits     ██████░░░░░░░░░░░░░░░░░░░   24.17% 
 🌆 白天         64 commits     █████████████░░░░░░░░░░░░   53.33% 
-🌃 傍晚         23 commits     ████░░░░░░░░░░░░░░░░░░░░░   19.17% 
+🌃 傍晚         22 commits     ████░░░░░░░░░░░░░░░░░░░░░   18.33% 
 🌙 晚上         5 commits      █░░░░░░░░░░░░░░░░░░░░░░░░   4.17%
 
 ```
 📅 **我最有效率是 星期一** 
 
 ```text
-星期一          28 commits     █████░░░░░░░░░░░░░░░░░░░░   23.33% 
-星期二          20 commits     ████░░░░░░░░░░░░░░░░░░░░░   16.67% 
+星期一          30 commits     ██████░░░░░░░░░░░░░░░░░░░   25.0% 
+星期二          19 commits     ████░░░░░░░░░░░░░░░░░░░░░   15.83% 
 星期三          21 commits     ████░░░░░░░░░░░░░░░░░░░░░   17.5% 
 星期四          15 commits     ███░░░░░░░░░░░░░░░░░░░░░░   12.5% 
-星期五          14 commits     ███░░░░░░░░░░░░░░░░░░░░░░   11.67% 
+星期五          13 commits     ██░░░░░░░░░░░░░░░░░░░░░░░   10.83% 
 星期六          13 commits     ██░░░░░░░░░░░░░░░░░░░░░░░   10.83% 
 星期天          9 commits      ██░░░░░░░░░░░░░░░░░░░░░░░   7.5%
 
@@ -58,26 +58,26 @@
 ⌚︎ 时区: Asia/Shanghai
 
 💬 编程语言: 
-unity                    3 hrs 15 mins       ███████████████████░░░░░░   78.41% 
-C#                       29 mins             ███░░░░░░░░░░░░░░░░░░░░░░   11.7% 
-Other                    15 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   6.33% 
-ShaderLab                7 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   3.05% 
-GitIgnore file           1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   0.52%
+unity                    2 hrs 22 mins       ██████████████████░░░░░░░   72.49% 
+C#                       29 mins             ███░░░░░░░░░░░░░░░░░░░░░░   14.9% 
+Other                    15 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   8.07% 
+ShaderLab                7 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   3.88% 
+GitIgnore file           1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   0.66%
 
 🔥 编辑器: 
-Unity                    2 hrs 19 mins       ██████████████░░░░░░░░░░░   55.94% 
-Rider                    1 hr 50 mins        ███████████░░░░░░░░░░░░░░   44.06%
+Unity                    1 hr 55 mins        ██████████████░░░░░░░░░░░   59.13% 
+Rider                    1 hr 20 mins        ██████████░░░░░░░░░░░░░░░   40.87%
 
 🐱‍💻 项目: 
-URP-Gaussian-Blur-Rendere1 hr 3 mins         ██████░░░░░░░░░░░░░░░░░░░   25.54% 
-ShaderGraph-Energy-Shield51 mins             █████░░░░░░░░░░░░░░░░░░░░   20.58% 
-Unity-Grass-Rendering-Six50 mins             █████░░░░░░░░░░░░░░░░░░░░   20.31% 
-MGS-StealthCamo-ShaderGra34 mins             ███░░░░░░░░░░░░░░░░░░░░░░   13.67% 
-FullscreenSG-Outline-URP 23 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   9.39%
+URP-Gaussian-Blur-Rendere1 hr 3 mins         ████████░░░░░░░░░░░░░░░░░   32.54% 
+ShaderGraph-Energy-Shield51 mins             ██████░░░░░░░░░░░░░░░░░░░   26.21% 
+MGS-StealthCamo-ShaderGra34 mins             ████░░░░░░░░░░░░░░░░░░░░░   17.41% 
+FullscreenSG-Outline-URP 23 mins             ███░░░░░░░░░░░░░░░░░░░░░░   11.96% 
+Voronoi-Lava-ShaderGraph 13 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   6.68%
 
 💻 操作系统: 
-Unknown OS               2 hrs 19 mins       ██████████████░░░░░░░░░░░   55.94% 
-Windows                  1 hr 50 mins        ███████████░░░░░░░░░░░░░░   44.06%
+Unknown OS               1 hr 55 mins        ██████████████░░░░░░░░░░░   59.13% 
+Windows                  1 hr 20 mins        ██████████░░░░░░░░░░░░░░░   40.87%
 
 ```
 
@@ -91,7 +91,7 @@ ShaderLab                2 repos             ░░░░░░░░░░░�
 
 
 
- Last Updated on 29/11/2026
+ Last Updated on 30/11/2026
 <!--END_SECTION:waka-->
 
 ### 📈 编码语言统计
