@@ -15,17 +15,17 @@
 
 <strong>WakaTime</strong>
 <!--START_SECTION:waka-->
-![Lines of code](https://img.shields.io/badge/%E4%BB%8E%E3%80%8C%E4%BD%A0%E5%A5%BD%E4%B8%96%E7%95%8C%E3%80%8D%E6%88%91%E5%B7%B2%E7%BB%8F%E5%86%99%E4%BA%86-30.3%20million%20%E8%A1%8C%E4%BB%A3%E7%A0%81-blue)
+![Lines of code](https://img.shields.io/badge/%E4%BB%8E%E3%80%8C%E4%BD%A0%E5%A5%BD%E4%B8%96%E7%95%8C%E3%80%8D%E6%88%91%E5%B7%B2%E7%BB%8F%E5%86%99%E4%BA%86-30.6%20million%20%E8%A1%8C%E4%BB%A3%E7%A0%81-blue)
 
 **🐱 我的 GitHub 数据** 
 
-> 🏆 796 今年的贡献 2026
+> 🏆 798 今年的贡献 2026
  > 
 > 📦 13.2 MB 占用了 GitHub 内存 
  > 
 > 🚫 不开放招聘
  > 
-> 📜 274 公共仓库 
+> 📜 276 公共仓库 
  > 
 > 🔑 1 私人仓库 
  > 
@@ -33,8 +33,8 @@
 
 ```text
 🌞 早晨         29 commits     ██████░░░░░░░░░░░░░░░░░░░   24.17% 
-🌆 白天         65 commits     █████████████░░░░░░░░░░░░   54.17% 
-🌃 傍晚         21 commits     ████░░░░░░░░░░░░░░░░░░░░░   17.5% 
+🌆 白天         64 commits     █████████████░░░░░░░░░░░░   53.33% 
+🌃 傍晚         22 commits     ████░░░░░░░░░░░░░░░░░░░░░   18.33% 
 🌙 晚上         5 commits      █░░░░░░░░░░░░░░░░░░░░░░░░   4.17%
 
 ```
@@ -43,10 +43,10 @@
 ```text
 星期一          30 commits     ██████░░░░░░░░░░░░░░░░░░░   25.0% 
 星期二          19 commits     ████░░░░░░░░░░░░░░░░░░░░░   15.83% 
-星期三          21 commits     ████░░░░░░░░░░░░░░░░░░░░░   17.5% 
+星期三          22 commits     ████░░░░░░░░░░░░░░░░░░░░░   18.33% 
 星期四          15 commits     ███░░░░░░░░░░░░░░░░░░░░░░   12.5% 
 星期五          13 commits     ██░░░░░░░░░░░░░░░░░░░░░░░   10.83% 
-星期六          13 commits     ██░░░░░░░░░░░░░░░░░░░░░░░   10.83% 
+星期六          12 commits     ██░░░░░░░░░░░░░░░░░░░░░░░   10.0% 
 星期天          9 commits      ██░░░░░░░░░░░░░░░░░░░░░░░   7.5%
 
 ```
@@ -58,26 +58,26 @@
 ⌚︎ 时区: Asia/Shanghai
 
 💬 编程语言: 
-unity                    5 hrs 1 min         ███████████████████░░░░░░   77.79% 
-C#                       53 mins             ███░░░░░░░░░░░░░░░░░░░░░░   13.91% 
-Other                    15 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   4.07% 
-ShaderLab                14 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   3.7% 
-GitIgnore file           2 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   0.53%
+unity                    5 hrs 56 mins       ███████████████████░░░░░░   76.82% 
+ShaderLab                38 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   8.24% 
+HLSL                     33 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   7.12% 
+C#                       27 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   5.89% 
+Other                    7 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   1.6%
 
 🔥 编辑器: 
-Unity                    4 hrs 32 mins       █████████████████░░░░░░░░   70.26% 
-Rider                    1 hr 55 mins        ███████░░░░░░░░░░░░░░░░░░   29.74%
+Unity                    5 hrs 43 mins       ██████████████████░░░░░░░   73.88% 
+Rider                    2 hrs 1 min         ██████░░░░░░░░░░░░░░░░░░░   26.12%
 
 🐱‍💻 项目: 
-Pokemon-Mystery-Dungeon-S1 hr 33 mins        ██████░░░░░░░░░░░░░░░░░░░   24.19% 
-URP-Gaussian-Blur-Rendere1 hr 3 mins         ████░░░░░░░░░░░░░░░░░░░░░   16.44% 
-Pokemon-Terastallize-Shad1 hr 1 min          ████░░░░░░░░░░░░░░░░░░░░░   15.94% 
-ShaderGraph-Energy-Shield51 mins             ███░░░░░░░░░░░░░░░░░░░░░░   13.24% 
-ShaderGraph-Holographic-C36 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   9.35%
+ShaderGraph-CelShading-UR1 hr 53 mins        ██████░░░░░░░░░░░░░░░░░░░   24.38% 
+Pokemon-Mystery-Dungeon-S1 hr 33 mins        █████░░░░░░░░░░░░░░░░░░░░   20.21% 
+URP-BOTW-Stylized-Grass  1 hr 23 mins        ████░░░░░░░░░░░░░░░░░░░░░   17.92% 
+Pokemon-Terastallize-Shad1 hr 1 min          ███░░░░░░░░░░░░░░░░░░░░░░   13.32% 
+ShaderGraph-Holographic-C36 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   7.81%
 
 💻 操作系统: 
-Unknown OS               4 hrs 32 mins       █████████████████░░░░░░░░   70.26% 
-Windows                  1 hr 55 mins        ███████░░░░░░░░░░░░░░░░░░   29.74%
+Unknown OS               5 hrs 43 mins       ██████████████████░░░░░░░   73.88% 
+Windows                  2 hrs 1 min         ██████░░░░░░░░░░░░░░░░░░░   26.12%
 
 ```
 
@@ -91,7 +91,7 @@ ShaderLab                2 repos             ░░░░░░░░░░░�
 
 
 
- Last Updated on 01/12/2026
+ Last Updated on 02/12/2026
 <!--END_SECTION:waka-->
 
 ### 📈 编码语言统计
