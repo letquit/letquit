@@ -19,7 +19,7 @@
 
 **🐱 我的 GitHub 数据** 
 
-> 🏆 798 今年的贡献 2026
+> 🏆 799 今年的贡献 2026
  > 
 > 📦 13.2 MB 占用了 GitHub 内存 
  > 
@@ -58,26 +58,26 @@
 ⌚︎ 时区: Asia/Shanghai
 
 💬 编程语言: 
-unity                    5 hrs 56 mins       ███████████████████░░░░░░   76.82% 
-ShaderLab                38 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   8.24% 
-HLSL                     33 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   7.12% 
-C#                       27 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   5.89% 
-Other                    7 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   1.6%
+unity                    5 hrs 48 mins       ███████████████████░░░░░░   76.38% 
+ShaderLab                38 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   8.39% 
+HLSL                     33 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   7.25% 
+C#                       27 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   6.0% 
+Other                    7 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   1.63%
 
 🔥 编辑器: 
-Unity                    5 hrs 43 mins       ██████████████████░░░░░░░   73.88% 
-Rider                    2 hrs 1 min         ██████░░░░░░░░░░░░░░░░░░░   26.12%
+Unity                    5 hrs 34 mins       ██████████████████░░░░░░░   73.39% 
+Rider                    2 hrs 1 min         ██████░░░░░░░░░░░░░░░░░░░   26.61%
 
 🐱‍💻 项目: 
-ShaderGraph-CelShading-UR1 hr 53 mins        ██████░░░░░░░░░░░░░░░░░░░   24.38% 
-Pokemon-Mystery-Dungeon-S1 hr 33 mins        █████░░░░░░░░░░░░░░░░░░░░   20.21% 
-URP-BOTW-Stylized-Grass  1 hr 23 mins        ████░░░░░░░░░░░░░░░░░░░░░   17.92% 
-Pokemon-Terastallize-Shad1 hr 1 min          ███░░░░░░░░░░░░░░░░░░░░░░   13.32% 
-ShaderGraph-Holographic-C36 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   7.81%
+ShaderGraph-CelShading-UR1 hr 53 mins        ██████░░░░░░░░░░░░░░░░░░░   24.84% 
+Pokemon-Mystery-Dungeon-S1 hr 33 mins        █████░░░░░░░░░░░░░░░░░░░░   20.59% 
+URP-BOTW-Stylized-Grass  1 hr 23 mins        ████░░░░░░░░░░░░░░░░░░░░░   18.25% 
+Pokemon-Terastallize-Shad1 hr 1 min          ███░░░░░░░░░░░░░░░░░░░░░░   13.57% 
+ShaderGraph-Holographic-C36 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   7.95%
 
 💻 操作系统: 
-Unknown OS               5 hrs 43 mins       ██████████████████░░░░░░░   73.88% 
-Windows                  2 hrs 1 min         ██████░░░░░░░░░░░░░░░░░░░   26.12%
+Unknown OS               5 hrs 34 mins       ██████████████████░░░░░░░   73.39% 
+Windows                  2 hrs 1 min         ██████░░░░░░░░░░░░░░░░░░░   26.61%
 
 ```
 
@@ -91,7 +91,7 @@ ShaderLab                2 repos             ░░░░░░░░░░░�
 
 
 
- Last Updated on 02/12/2026
+ Last Updated on 04/12/2026
 <!--END_SECTION:waka-->
 
 ### 📈 编码语言统计
