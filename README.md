@@ -58,26 +58,26 @@
 ⌚︎ 时区: Asia/Shanghai
 
 💬 编程语言: 
-unity                    5 hrs 24 mins       ███████████████░░░░░░░░░░   60.35% 
-C#                       1 hr 47 mins        █████░░░░░░░░░░░░░░░░░░░░   19.89% 
-ShaderLab                42 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   7.82% 
-HLSL                     33 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   6.14% 
-Unity3D Asset            17 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   3.3%
+unity                    6 hrs 5 mins        ███████████████░░░░░░░░░░   60.92% 
+C#                       1 hr 54 mins        ████░░░░░░░░░░░░░░░░░░░░░   19.11% 
+ShaderLab                42 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   7.02% 
+HLSL                     33 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   5.52% 
+Unity3D Asset            17 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   2.96%
 
 🔥 编辑器: 
-Unity                    4 hrs 32 mins       ████████████░░░░░░░░░░░░░   50.61% 
-Rider                    4 hrs 25 mins       ████████████░░░░░░░░░░░░░   49.39%
+Unity                    5 hrs 12 mins       █████████████░░░░░░░░░░░░   52.18% 
+Rider                    4 hrs 46 mins       ████████████░░░░░░░░░░░░░   47.82%
 
 🐱‍💻 项目: 
-Zelda-TOTK-Recall-URP-Pos3 hrs 24 mins       █████████░░░░░░░░░░░░░░░░   38.07% 
-ShaderGraph-CelShading-UR1 hr 53 mins        █████░░░░░░░░░░░░░░░░░░░░   21.04% 
-URP-BOTW-Stylized-Grass  1 hr 23 mins        ███░░░░░░░░░░░░░░░░░░░░░░   15.46% 
-Unity-Procedural-Animatio1 hr 8 mins         ███░░░░░░░░░░░░░░░░░░░░░░   12.68% 
-ShaderGraph-VFXGraph-BotW39 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   7.29%
+Zelda-TOTK-Recall-URP-Pos3 hrs 24 mins       ████████░░░░░░░░░░░░░░░░░   34.18% 
+ShaderGraph-CelShading-UR1 hr 53 mins        ████░░░░░░░░░░░░░░░░░░░░░   18.89% 
+URP-BOTW-Stylized-Grass  1 hr 23 mins        ███░░░░░░░░░░░░░░░░░░░░░░   13.88% 
+Unity-Procedural-Animatio1 hr 13 mins        ███░░░░░░░░░░░░░░░░░░░░░░   12.34% 
+Unity-Procedural-Animatio1 hr 8 mins         ██░░░░░░░░░░░░░░░░░░░░░░░   11.39%
 
 💻 操作系统: 
-Unknown OS               4 hrs 32 mins       ████████████░░░░░░░░░░░░░   50.61% 
-Windows                  4 hrs 25 mins       ████████████░░░░░░░░░░░░░   49.39%
+Unknown OS               5 hrs 12 mins       █████████████░░░░░░░░░░░░   52.18% 
+Windows                  4 hrs 46 mins       ████████████░░░░░░░░░░░░░   47.82%
 
 ```
 
@@ -91,7 +91,7 @@ ShaderLab                2 repos             ░░░░░░░░░░░�
 
 
 
- Last Updated on 08/12/2026
+ Last Updated on 09/12/2026
 <!--END_SECTION:waka-->
 
 ### 📈 编码语言统计
