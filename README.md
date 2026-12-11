@@ -15,17 +15,17 @@
 
 <strong>WakaTime</strong>
 <!--START_SECTION:waka-->
-![Lines of code](https://img.shields.io/badge/%E4%BB%8E%E3%80%8C%E4%BD%A0%E5%A5%BD%E4%B8%96%E7%95%8C%E3%80%8D%E6%88%91%E5%B7%B2%E7%BB%8F%E5%86%99%E4%BA%86-31.0%20million%20%E8%A1%8C%E4%BB%A3%E7%A0%81-blue)
+![Lines of code](https://img.shields.io/badge/%E4%BB%8E%E3%80%8C%E4%BD%A0%E5%A5%BD%E4%B8%96%E7%95%8C%E3%80%8D%E6%88%91%E5%B7%B2%E7%BB%8F%E5%86%99%E4%BA%86-30.9%20million%20%E8%A1%8C%E4%BB%A3%E7%A0%81-blue)
 
 **🐱 我的 GitHub 数据** 
 
-> 🏆 807 今年的贡献 2026
+> 🏆 808 今年的贡献 2026
  > 
 > 📦 13.4 MB 占用了 GitHub 内存 
  > 
 > 🚫 不开放招聘
  > 
-> 📜 280 公共仓库 
+> 📜 281 公共仓库 
  > 
 > 🔑 1 私人仓库 
  > 
@@ -33,8 +33,8 @@
 
 ```text
 🌞 早晨         29 commits     ██████░░░░░░░░░░░░░░░░░░░   24.17% 
-🌆 白天         61 commits     ████████████░░░░░░░░░░░░░   50.83% 
-🌃 傍晚         25 commits     █████░░░░░░░░░░░░░░░░░░░░   20.83% 
+🌆 白天         62 commits     █████████████░░░░░░░░░░░░   51.67% 
+🌃 傍晚         24 commits     █████░░░░░░░░░░░░░░░░░░░░   20.0% 
 🌙 晚上         5 commits      █░░░░░░░░░░░░░░░░░░░░░░░░   4.17%
 
 ```
@@ -58,26 +58,26 @@
 ⌚︎ 时区: Asia/Shanghai
 
 💬 编程语言: 
-unity                    6 hrs 13 mins       ███████████████░░░░░░░░░░   61.78% 
-C#                       3 hrs               ███████░░░░░░░░░░░░░░░░░░   29.76% 
-Unity3D Asset            17 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   2.93% 
-GitIgnore file           13 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   2.19% 
-ShaderLab                10 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   1.74%
+unity                    6 hrs 48 mins       ████████████████░░░░░░░░░   63.82% 
+C#                       3 hrs               ███████░░░░░░░░░░░░░░░░░░   28.17% 
+Unity3D Asset            17 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   2.78% 
+GitIgnore file           13 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   2.08% 
+ShaderLab                10 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   1.65%
 
 🔥 编辑器: 
-Unity                    5 hrs 32 mins       █████████████░░░░░░░░░░░░   54.88% 
-Rider                    4 hrs 33 mins       ███████████░░░░░░░░░░░░░░   45.12%
+Unity                    6 hrs 6 mins        ██████████████░░░░░░░░░░░   57.29% 
+Rider                    4 hrs 33 mins       ██████████░░░░░░░░░░░░░░░   42.71%
 
 🐱‍💻 项目: 
-Unity-Procedural-Animatio4 hrs 37 mins       ███████████░░░░░░░░░░░░░░   45.87% 
-Zelda-TOTK-Recall-URP-Pos3 hrs 24 mins       ████████░░░░░░░░░░░░░░░░░   33.85% 
-Unity-Procedural-Animatio1 hr 8 mins         ██░░░░░░░░░░░░░░░░░░░░░░░   11.28% 
-ShaderGraph-VFXGraph-BotW39 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   6.48% 
-recall-unity-qa-c1ecc7c217 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   1.3%
+Unity-Procedural-Animatio4 hrs 37 mins       ██████████░░░░░░░░░░░░░░░   43.42% 
+Zelda-TOTK-Recall-URP-Pos3 hrs 24 mins       ████████░░░░░░░░░░░░░░░░░   32.04% 
+Unity-Procedural-Animatio1 hr 8 mins         ██░░░░░░░░░░░░░░░░░░░░░░░   10.68% 
+ShaderGraph-VFXGraph-BotW39 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   6.14% 
+Procedural-Animation-Unit34 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   5.34%
 
 💻 操作系统: 
-Unknown OS               5 hrs 32 mins       █████████████░░░░░░░░░░░░   54.88% 
-Windows                  4 hrs 33 mins       ███████████░░░░░░░░░░░░░░   45.12%
+Unknown OS               6 hrs 6 mins        ██████████████░░░░░░░░░░░   57.29% 
+Windows                  4 hrs 33 mins       ██████████░░░░░░░░░░░░░░░   42.71%
 
 ```
 
@@ -91,7 +91,7 @@ ShaderLab                2 repos             ░░░░░░░░░░░�
 
 
 
- Last Updated on 10/12/2026
+ Last Updated on 11/12/2026
 <!--END_SECTION:waka-->
 
 ### 📈 编码语言统计
