@@ -15,17 +15,17 @@
 
 <strong>WakaTime</strong>
 <!--START_SECTION:waka-->
-![Lines of code](https://img.shields.io/badge/%E4%BB%8E%E3%80%8C%E4%BD%A0%E5%A5%BD%E4%B8%96%E7%95%8C%E3%80%8D%E6%88%91%E5%B7%B2%E7%BB%8F%E5%86%99%E4%BA%86-30.9%20million%20%E8%A1%8C%E4%BB%A3%E7%A0%81-blue)
+![Lines of code](https://img.shields.io/badge/%E4%BB%8E%E3%80%8C%E4%BD%A0%E5%A5%BD%E4%B8%96%E7%95%8C%E3%80%8D%E6%88%91%E5%B7%B2%E7%BB%8F%E5%86%99%E4%BA%86-28.8%20million%20%E8%A1%8C%E4%BB%A3%E7%A0%81-blue)
 
 **🐱 我的 GitHub 数据** 
 
-> 🏆 810 今年的贡献 2026
+> 🏆 811 今年的贡献 2026
  > 
 > 📦 13.4 MB 占用了 GitHub 内存 
  > 
 > 🚫 不开放招聘
  > 
-> 📜 282 公共仓库 
+> 📜 283 公共仓库 
  > 
 > 🔑 1 私人仓库 
  > 
@@ -33,16 +33,16 @@
 
 ```text
 🌞 早晨         29 commits     ██████░░░░░░░░░░░░░░░░░░░   24.17% 
-🌆 白天         63 commits     █████████████░░░░░░░░░░░░   52.5% 
-🌃 傍晚         23 commits     ████░░░░░░░░░░░░░░░░░░░░░   19.17% 
+🌆 白天         62 commits     █████████████░░░░░░░░░░░░   51.67% 
+🌃 傍晚         24 commits     █████░░░░░░░░░░░░░░░░░░░░   20.0% 
 🌙 晚上         5 commits      █░░░░░░░░░░░░░░░░░░░░░░░░   4.17%
 
 ```
 📅 **我最有效率是 星期一** 
 
 ```text
-星期一          31 commits     ██████░░░░░░░░░░░░░░░░░░░   25.83% 
-星期二          19 commits     ████░░░░░░░░░░░░░░░░░░░░░   15.83% 
+星期一          30 commits     ██████░░░░░░░░░░░░░░░░░░░   25.0% 
+星期二          20 commits     ████░░░░░░░░░░░░░░░░░░░░░   16.67% 
 星期三          22 commits     ████░░░░░░░░░░░░░░░░░░░░░   18.33% 
 星期四          14 commits     ███░░░░░░░░░░░░░░░░░░░░░░   11.67% 
 星期五          12 commits     ██░░░░░░░░░░░░░░░░░░░░░░░   10.0% 
@@ -58,25 +58,27 @@
 ⌚︎ 时区: Asia/Shanghai
 
 💬 编程语言: 
-unity                    5 hrs 37 mins       ███████████████████░░░░░░   78.04% 
-C#                       1 hr 15 mins        ████░░░░░░░░░░░░░░░░░░░░░   17.48% 
-GitIgnore file           13 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   3.07% 
-Other                    6 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   1.41%
+unity                    8 hrs 34 mins       █████████████░░░░░░░░░░░░   54.43% 
+C#                       4 hrs 10 mins       ██████░░░░░░░░░░░░░░░░░░░   26.52% 
+JavaScript               1 hr 31 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   9.64% 
+Markdown                 49 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   5.21% 
+Other                    33 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   3.51%
 
 🔥 编辑器: 
-Unity                    5 hrs 22 mins       ██████████████████░░░░░░░   74.52% 
-Rider                    1 hr 50 mins        ██████░░░░░░░░░░░░░░░░░░░   25.48%
+Unity                    7 hrs 56 mins       ████████████░░░░░░░░░░░░░   50.39% 
+Rider                    7 hrs 44 mins       ████████████░░░░░░░░░░░░░   49.1% 
+Antigravity              4 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   0.51%
 
 🐱‍💻 项目: 
-Unity-Procedural-Animatio4 hrs 37 mins       ████████████████░░░░░░░░░   64.11% 
-Unity-Procedural-Animatio1 hr 8 mins         ████░░░░░░░░░░░░░░░░░░░░░   15.76% 
-Procedural-Animation-Unit44 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   10.34% 
-Unity-Procedural-Walk-Cyc36 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   8.37% 
-DSH Desktop              6 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   1.41%
+Unity-Procedural-Biped-Wa4 hrs 49 mins       ███████░░░░░░░░░░░░░░░░░░   30.56% 
+Unity-Procedural-Animatio3 hrs 25 mins       █████░░░░░░░░░░░░░░░░░░░░   21.69% 
+Unity-Procedural-Walk-Cyc2 hrs 38 mins       ████░░░░░░░░░░░░░░░░░░░░░   16.77% 
+Pixel-Game-Studio        1 hr 54 mins        ███░░░░░░░░░░░░░░░░░░░░░░   12.12% 
+Procedural-Animation-Unit1 hr 50 mins        ███░░░░░░░░░░░░░░░░░░░░░░   11.73%
 
 💻 操作系统: 
-Unknown OS               5 hrs 22 mins       ██████████████████░░░░░░░   74.52% 
-Windows                  1 hr 50 mins        ██████░░░░░░░░░░░░░░░░░░░   25.48%
+Unknown OS               7 hrs 56 mins       ████████████░░░░░░░░░░░░░   50.39% 
+Windows                  7 hrs 49 mins       ████████████░░░░░░░░░░░░░   49.61%
 
 ```
 
@@ -90,7 +92,7 @@ ShaderLab                2 repos             ░░░░░░░░░░░�
 
 
 
- Last Updated on 14/12/2026
+ Last Updated on 15/12/2026
 <!--END_SECTION:waka-->
 
 ### 📈 编码语言统计
