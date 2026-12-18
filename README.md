@@ -58,27 +58,27 @@
 ⌚︎ 时区: Asia/Shanghai
 
 💬 编程语言: 
-unity                    9 hrs 7 mins        ██████████████░░░░░░░░░░░   58.03% 
-C#                       3 hrs 30 mins       █████░░░░░░░░░░░░░░░░░░░░   22.3% 
-JavaScript               1 hr 31 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   9.67% 
-Markdown                 54 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   5.73% 
-Other                    27 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   2.87%
+unity                    12 hrs 2 mins       █████████████████░░░░░░░░   69.34% 
+C#                       2 hrs 14 mins       ███░░░░░░░░░░░░░░░░░░░░░░   12.86% 
+JavaScript               1 hr 31 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   8.75% 
+Markdown                 54 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   5.19% 
+Other                    27 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   2.6%
 
 🔥 编辑器: 
-Unity                    8 hrs 40 mins       █████████████░░░░░░░░░░░░   55.19% 
-Rider                    6 hrs 57 mins       ███████████░░░░░░░░░░░░░░   44.29% 
-Antigravity              4 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   0.51%
+Unity                    11 hrs 35 mins      ████████████████░░░░░░░░░   66.77% 
+Rider                    5 hrs 41 mins       ████████░░░░░░░░░░░░░░░░░   32.77% 
+Antigravity              4 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   0.46%
 
 🐱‍💻 项目: 
-Unity-Procedural-Biped-Wa8 hrs 15 mins       █████████████░░░░░░░░░░░░   52.6% 
-Unity-Procedural-Walk-Cyc2 hrs 38 mins       ████░░░░░░░░░░░░░░░░░░░░░   16.82% 
-Pixel-Game-Studio        1 hr 54 mins        ███░░░░░░░░░░░░░░░░░░░░░░   12.16% 
-Procedural-Animation-Unit1 hr 50 mins        ███░░░░░░░░░░░░░░░░░░░░░░   11.76% 
-PinguWalkTest_01a27393   44 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   4.68%
+Unity-Procedural-Biped-Wa11 hrs 36 mins      ████████████████░░░░░░░░░   66.86% 
+Unity-Procedural-Walk-Cyc2 hrs 38 mins       ███░░░░░░░░░░░░░░░░░░░░░░   15.22% 
+Pixel-Game-Studio        1 hr 54 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   11.0% 
+PinguWalkTest_01a27393   44 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   4.24% 
+Procedural-Animation-Unit10 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   1.02%
 
 💻 操作系统: 
-Unknown OS               8 hrs 40 mins       █████████████░░░░░░░░░░░░   55.19% 
-Windows                  7 hrs 2 mins        ███████████░░░░░░░░░░░░░░   44.81%
+Unknown OS               11 hrs 35 mins      ████████████████░░░░░░░░░   66.77% 
+Windows                  5 hrs 46 mins       ████████░░░░░░░░░░░░░░░░░   33.23%
 
 ```
 
@@ -92,7 +92,7 @@ ShaderLab                2 repos             ░░░░░░░░░░░�
 
 
 
- Last Updated on 17/12/2026
+ Last Updated on 18/12/2026
 <!--END_SECTION:waka-->
 
 ### 📈 编码语言统计
