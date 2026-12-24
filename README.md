@@ -19,7 +19,7 @@
 
 **🐱 我的 GitHub 数据** 
 
-> 🏆 827 今年的贡献 2026
+> 🏆 829 今年的贡献 2026
  > 
 > 📦 13.6 MB 占用了 GitHub 内存 
  > 
@@ -58,24 +58,20 @@
 ⌚︎ 时区: Asia/Shanghai
 
 💬 编程语言: 
-unity                    8 hrs 29 mins       ███████████████████████░░   92.88% 
-C#                       27 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   5.05% 
-Unity3D Asset            6 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   1.2% 
-Markdown                 4 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   0.87%
+unity                    8 hrs 17 mins       █████████████████████████   100.0%
 
 🔥 编辑器: 
-Unity                    8 hrs 25 mins       ███████████████████████░░   92.19% 
-Rider                    42 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   7.81%
+Unity                    8 hrs 17 mins       █████████████████████████   100.0%
 
 🐱‍💻 项目: 
-Unity-Procedural-Biped-Wa6 hrs 47 mins       ██████████████████░░░░░░░   74.32% 
-Unity-ShaderGraph-Basics 1 hr 23 mins        ███░░░░░░░░░░░░░░░░░░░░░░   15.17% 
-Unity-Procedural-Walk-Cyc55 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   10.12% 
-Unity-Procedural-Animatio2 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   0.39%
+Unity-Procedural-Biped-Wa3 hrs 20 mins       ██████████░░░░░░░░░░░░░░░   40.34% 
+Unity-ShaderGraph-Basics 3 hrs 3 mins        █████████░░░░░░░░░░░░░░░░   36.91% 
+Unity-Procedural-Walk-Cyc55 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   11.16% 
+Pixel-Game-Studio        55 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   11.16% 
+Unity-Procedural-Animatio2 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   0.43%
 
 💻 操作系统: 
-Unknown OS               8 hrs 25 mins       ███████████████████████░░   92.19% 
-Windows                  42 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   7.81%
+Unknown OS               8 hrs 17 mins       █████████████████████████   100.0%
 
 ```
 
@@ -89,7 +85,7 @@ ShaderLab                1 repo              ░░░░░░░░░░░�
 
 
 
- Last Updated on 23/12/2026
+ Last Updated on 24/12/2026
 <!--END_SECTION:waka-->
 
 ### 📈 编码语言统计
