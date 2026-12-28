@@ -15,17 +15,17 @@
 
 <strong>WakaTime</strong>
 <!--START_SECTION:waka-->
-![Lines of code](https://img.shields.io/badge/%E4%BB%8E%E3%80%8C%E4%BD%A0%E5%A5%BD%E4%B8%96%E7%95%8C%E3%80%8D%E6%88%91%E5%B7%B2%E7%BB%8F%E5%86%99%E4%BA%86-15.8%20million%20%E8%A1%8C%E4%BB%A3%E7%A0%81-blue)
+![Lines of code](https://img.shields.io/badge/%E4%BB%8E%E3%80%8C%E4%BD%A0%E5%A5%BD%E4%B8%96%E7%95%8C%E3%80%8D%E6%88%91%E5%B7%B2%E7%BB%8F%E5%86%99%E4%BA%86-15.7%20million%20%E8%A1%8C%E4%BB%A3%E7%A0%81-blue)
 
 **🐱 我的 GitHub 数据** 
 
-> 🏆 835 今年的贡献 2026
+> 🏆 837 今年的贡献 2026
  > 
-> 📦 13.6 MB 占用了 GitHub 内存 
+> 📦 13.7 MB 占用了 GitHub 内存 
  > 
 > 🚫 不开放招聘
  > 
-> 📜 287 公共仓库 
+> 📜 288 公共仓库 
  > 
 > 🔑 1 私人仓库 
  > 
@@ -58,26 +58,26 @@
 ⌚︎ 时区: Asia/Shanghai
 
 💬 编程语言: 
-unity                    10 hrs 41 mins      ███████████████░░░░░░░░░░   62.75% 
-C#                       2 hrs 4 mins        ███░░░░░░░░░░░░░░░░░░░░░░   12.23% 
-Markdown                 1 hr 18 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   7.68% 
-Other                    1 hr 14 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   7.26% 
-HLSL                     42 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   4.14%
+unity                    10 hrs 28 mins      ██████████████░░░░░░░░░░░   57.43% 
+C#                       3 hrs 49 mins       █████░░░░░░░░░░░░░░░░░░░░   20.96% 
+Other                    1 hr 4 mins         █░░░░░░░░░░░░░░░░░░░░░░░░   5.85% 
+ShaderLab                45 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   4.15% 
+HLSL                     42 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   3.86%
 
 🔥 编辑器: 
-Unity                    10 hrs 10 mins      ███████████████░░░░░░░░░░   59.74% 
-Rider                    6 hrs 51 mins       ██████████░░░░░░░░░░░░░░░   40.26%
+Unity                    9 hrs 57 mins       █████████████░░░░░░░░░░░░   54.62% 
+Rider                    8 hrs 16 mins       ███████████░░░░░░░░░░░░░░   45.38%
 
 🐱‍💻 项目: 
-Pixel-Game-Studio        9 hrs 4 mins        █████████████░░░░░░░░░░░░   53.32% 
-Unity-ShaderGraph-Basics 5 hrs 13 mins       ███████░░░░░░░░░░░░░░░░░░   30.67% 
-ComfyUI                  1 hr 50 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   10.83% 
-new-chat                 32 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   3.14% 
-Scene11Check             10 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   1.04%
+Pixel-Game-Studio        9 hrs 6 mins        ████████████░░░░░░░░░░░░░   49.97% 
+Unity-ShaderGraph-Basics 4 hrs 30 mins       ██████░░░░░░░░░░░░░░░░░░░   24.73% 
+Unity-Procedural-Biped-Wa1 hr 45 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   9.62% 
+Unity-2D-NormalMap-Lighti58 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   5.3% 
+world                    53 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   4.91%
 
 💻 操作系统: 
-Unknown OS               10 hrs 10 mins      ███████████████░░░░░░░░░░   59.74% 
-Windows                  6 hrs 51 mins       ██████████░░░░░░░░░░░░░░░   40.26%
+Unknown OS               9 hrs 57 mins       █████████████░░░░░░░░░░░░   54.62% 
+Windows                  8 hrs 16 mins       ███████████░░░░░░░░░░░░░░   45.38%
 
 ```
 
@@ -91,7 +91,7 @@ ShaderLab                1 repo              ░░░░░░░░░░░�
 
 
 
- Last Updated on 27/12/2026
+ Last Updated on 28/12/2026
 <!--END_SECTION:waka-->
 
 ### 📈 编码语言统计
