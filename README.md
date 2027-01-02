@@ -19,7 +19,7 @@
 
 **🐱 我的 GitHub 数据** 
 
-> 🏆 0 今年的贡献 2027
+> 🏆 1 今年的贡献 2027
  > 
 > 📦 13.7 MB 占用了 GitHub 内存 
  > 
@@ -58,27 +58,27 @@
 ⌚︎ 时区: Asia/Shanghai
 
 💬 编程语言: 
-unity                    11 hrs 42 mins      ████████████░░░░░░░░░░░░░   50.92% 
-C#                       2 hrs 55 mins       ███░░░░░░░░░░░░░░░░░░░░░░   12.71% 
-Markdown                 2 hrs 51 mins       ███░░░░░░░░░░░░░░░░░░░░░░   12.44% 
-Other                    2 hrs 44 mins       ███░░░░░░░░░░░░░░░░░░░░░░   11.96% 
-ShaderLab                46 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   3.37%
+unity                    8 hrs 15 mins       █████████░░░░░░░░░░░░░░░░   35.81% 
+C#                       4 hrs 43 mins       █████░░░░░░░░░░░░░░░░░░░░   20.48% 
+Markdown                 4 hrs 18 mins       ████░░░░░░░░░░░░░░░░░░░░░   18.67% 
+Other                    3 hrs 26 mins       ███░░░░░░░░░░░░░░░░░░░░░░   14.92% 
+ShaderLab                46 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   3.38%
 
 🔥 编辑器: 
-Rider                    13 hrs 5 mins       ██████████████░░░░░░░░░░░   56.96% 
-Unity                    9 hrs 53 mins       ██████████░░░░░░░░░░░░░░░   43.03% 
+Rider                    18 hrs 2 mins       ███████████████████░░░░░░   78.12% 
+Unity                    5 hrs 2 mins        █████░░░░░░░░░░░░░░░░░░░░   21.87% 
 Antigravity              0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   0.01%
 
 🐱‍💻 项目: 
-Pixel-Game-Studio        15 hrs 12 mins      ████████████████░░░░░░░░░   66.14% 
-Unity-ShaderGraph-Basics 2 hrs 10 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   9.46% 
-Unity-Procedural-Biped-Wa1 hr 45 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   7.63% 
-Unity-Time-Reversal-Syste1 hr 6 mins         █░░░░░░░░░░░░░░░░░░░░░░░░   4.79% 
-Unity-2D-NormalMap-Lighti58 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   4.21%
+Pixel-Game-Studio        17 hrs 2 mins       ██████████████████░░░░░░░   73.82% 
+Unity-Procedural-Biped-Wa1 hr 45 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   7.6% 
+Unity-Time-Reversal-Syste1 hr 6 mins         █░░░░░░░░░░░░░░░░░░░░░░░░   4.77% 
+Unity-2D-NormalMap-Lighti58 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   4.23% 
+world                    53 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   3.88%
 
 💻 操作系统: 
-Windows                  13 hrs 5 mins       ██████████████░░░░░░░░░░░   56.97% 
-Unknown OS               9 hrs 53 mins       ██████████░░░░░░░░░░░░░░░   43.03%
+Windows                  18 hrs 2 mins       ███████████████████░░░░░░   78.13% 
+Unknown OS               5 hrs 2 mins        █████░░░░░░░░░░░░░░░░░░░░   21.87%
 
 ```
 
@@ -92,7 +92,7 @@ ShaderLab                1 repo              ░░░░░░░░░░░�
 
 
 
- Last Updated on 01/01/2027
+ Last Updated on 02/01/2027
 <!--END_SECTION:waka-->
 
 ### 📈 编码语言统计
